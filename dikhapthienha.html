@@ -24,7 +24,7 @@
 
 <div id="start-overlay">
     <h1>Chạm để mở món quà 💗</h1>
-    <p>Hãy bật âm lượng nhé</p>
+    <p>Tận hưởng món quà này nha</p>
 </div>
 
 <canvas id="hearts-bg"></canvas>
@@ -36,16 +36,16 @@
 <script>
 // --- 1. NHẬN DỮ LIỆU TỪ MÃ QR ---
 const urlParams = new URLSearchParams(window.location.search);
-const userName = urlParams.get('name') || "Vợ yêu";
-const userMsg = urlParams.get('msg') || "Đi khắp thiên hà chỉ tìm thấy em";
+const userName = urlParams.get('name') || "Người thương";
+const userMsg = urlParams.get('msg') || "Đi khắp thiên hà cùng đôi ta";
 const customImg = urlParams.get('img');
 
 const WORDS = [
     userName, userMsg, 
-    "Cám ơn Em vì", "đã bên anh", 
-    "Mãi mãi", "Thương em", "Yêu em", 
-    "Bất Ngờ Chưa", "Yêu em", "Đi khắp thiên hà...", 
-    "Chỉ tìm thấy em", "My Love", "💗"
+    "Cám ơn anh vì", "đã bên em", 
+    "Mãi mãi", "Thương anh", "Yêu anh", 
+    "Bất Ngờ Chưa", "Yêu anh", "Đi khắp thiên hà...", 
+    "Chỉ tìm thấy đôi ta", "My Love", "💗"
 ];
 
 let IMAGES = customImg ? [customImg] : [
